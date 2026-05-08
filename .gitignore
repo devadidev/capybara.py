@@ -9,3 +9,17 @@ build/
 dist/
 geckodriver.log
 ghostdriver.log
+
+# sdet-course / Next.js
+sdet-course/node_modules/
+sdet-course/.next/
+sdet-course/.next-cache/
+sdet-course/.turbo/
+sdet-course/.vercel/
+sdet-course/coverage/
+sdet-course/playwright-report/
+sdet-course/test-results/
+sdet-course/.env
+sdet-course/.env.local
+sdet-course/.env*.local
+sdet-course/.docs/
